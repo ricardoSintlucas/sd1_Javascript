@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="en">
+	<head>
+		<meta charset="UTF-8">
+		<meta name="viewport" content="width=device-width, initial-scale=1">
+		<title>The awesome web shop 👋</title>
+		<link rel="stylesheet" href="main_ricardo_creemers.css">
+		<script src="web_shop_logic_ricardo_creemers.js"></script>
+		<link rel="preconnect" href="https://fonts.googleapis.com">
+		<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+		<link href="https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
+	</head>
+	<body>
+		<h1>The awesome web shop</h1>
+		<div class="item-holder">
+
+			<div class="item">
+				<h2 class="item-title">Puppy 1</h2>
+				<img class="item-image" src="img/puppy1.jpg" alt="puppy 1">
+				<p id="puppy1-stock" class="item-description">amount: 10</p>
+				<p id="puppy1-price" class="item-description">price:  </p>
+				<a class="button" href="#" onclick="buyProduct('puppy1');">add to cart</a>
+			</div>
+			<div class="item">
+				<h2 class="item-title">Puppy 2</h2>
+				<img class="item-image" src="img/puppy2.jpg" alt="puppy 2">
+				<p id="puppy2-stock" class="item-description">amount: </p>
+				<p id="puppy2-price" class="item-description">price:  </p>
+				<a class="button" href="#" onclick="buyProduct('puppy2');">add to cart</a>
+			</div>
+			<div class="item">
+				<h2 class="item-title">Puppy 3</h2>
+				<img class="item-image" src="img/puppy3.jpg" alt="puppy 3">
+				<p id="puppy3-stock" class="item-description">Description: </p>
+				<p id="puppy3-price" class="item-description">price:  </p>
+				<a class="button" href="#" onclick="buyProduct('puppy3');">add to cart</a>
+			</div>
+
+			<div class="item cart">
+				<h2 class="item-title">Cart</h2>
+				<p id="cart-text" class="checkout-text"></p>
+				<p class="checkout-text">_______________________________ +</p>
+				<p id="total-price" class="checkout-text">€0,-</p>
+			</div>
+
+		</div>
+		
+	</body>
+</html>

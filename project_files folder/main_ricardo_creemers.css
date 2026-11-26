@@ -1,0 +1,46 @@
+html,body{
+    font-family: "Roboto", sans-serif;
+    font-optical-sizing: auto;
+    font-style: normal;
+    color: #21290f;
+}
+
+.item-holder{
+    width: 100vw;
+    display: flex;
+    justify-content: space-evenly;
+}
+
+.item{
+    width: 20vw;
+    height: 27vw;
+    padding: 1vw;
+    border: 2px solid #d1d6c6;
+    text-align: center;
+}
+
+.item .item-title{
+    margin-top: 0;
+}
+
+.item .button{
+    background-color: #87aa27;
+    color:#FFFFFF;
+    padding: 15px;
+    text-decoration: none;
+    display: block;
+    border-radius: 3px;
+}
+
+.item .button:hover {
+    background-color: #597113;
+}
+
+.item .item-image{
+    width: 17vw;
+}
+
+.cart{
+    text-align:left;
+}
+
